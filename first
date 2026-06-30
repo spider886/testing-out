@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Digital Marketing Professional specializing in SEO, PPC, Social Media Marketing, and Brand Strategy. View my portfolio and case studies.">
+    <meta name="keywords" content="digital marketing, SEO specialist, PPC expert, social media marketing, content strategy, marketing portfolio">
+    <meta name="author" content="Your Name">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Digital Marketing Portfolio | Your Name">
+    <meta property="og:description" content="Award-winning digital marketing professional helping brands grow through strategic marketing solutions.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="[yourwebsite.com](https://yourwebsite.com)">
+    <meta property="og:image" content="assets/images/og-image.jpg">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Digital Marketing Portfolio | Your Name">
+    <meta name="twitter:description" content="Award-winning digital marketing professional helping brands grow.">
+    
+    <title>Digital Marketing Portfolio | Your Name</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
+    <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+    <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap)" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-circle"></div>
+            <span class="loader-text">Loading</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-text">Portfolio</span>
+                <span class="logo-dot"></span>
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                <li class="nav-item"><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link nav-link--cta">Contact</a></li>
+            </ul>
+            
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-bg">
+                <div class="hero-gradient"></div>
+                <div class="floating-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                    <div class="shape shape-4"></div>
+                </div>
+            </div>
+            
+            <div class="hero-content container">
+                <div class="hero-text">
+                    <span class="hero-badge reveal-fade">
+                        <span class="badge-dot"></span>
+                        Available for new projects
+                    </span>
+                    
+                    <h1 class="hero-title reveal-fade">
+                        Transforming Brands Through
+                        <span class="text-gradient">Strategic Digital Marketing</span>
+                    </h1>
+                    
+                    <p class="hero-description reveal-fade">
+                        I'm a digital marketing strategist who combines data-driven insights with creative excellence to help businesses achieve measurable growth. From SEO and PPC to social media and content strategy, I craft campaigns that convert.
+                    </p>
+                    
+                    <div class="hero-cta reveal-fade">
+                        <a href="#portfolio" class="btn btn-primary">
+                            <span>View My Work</span>
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                        <a href="assets/resume.pdf" class="btn btn-secondary" download>
+                            <svg class="btn-icon-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                            </svg>
+                            <span>Download CV</span>
+                        </a>
+                        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+                    </div>
+                    
+                    <div class="hero-stats reveal-fade">
+                        <div class="stat">
+                            <span class="stat-number" data-count="50">0</span>
+                            <span class="stat-plus">+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="5">0</span>
+                            <span class="stat-plus">+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="30">0</span>
+                            <span class="stat-plus">+</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image reveal-fade">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-image-glow"></div>
+                        <img src="assets/images/profile-placeholder.jpg" alt="Digital Marketing Professional" class="hero-portrait">
+                        <div class="hero-image-ring"></div>
+                    </div>
+                    
+                    <!-- Floating Cards -->
+                    <div class="floating-card floating-card-1">
+                        <div class="floating-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M23 6l-9.5 9.5-5-5L1 18"/>
+                                <path d="M17 6h6v6"/>
+                            </svg>
+                        </div>
+                        <div class="floating-card-content">
+                            <span class="floating-card-value">+340%</span>
+                            <span class="floating-card-label">Traffic Growth</span>
+                        </div>
+                    </div>
+                    
+                    <div class="floating-card floating-card-2">
+                        <div class="floating-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <div class="floating-card-content">
+                            <span class="floating-card-value">5.2x</span>
+                            <span class="floating-card-label">Average ROAS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to about section">
+                <div class="scroll-indicator-mouse">
+                    <div class="scroll-indicator-wheel"></div>
+                </div>
+                <span>Scroll to explore</span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image reveal-left">
+                        <div class="about-image-wrapper">
+                            <img src="assets/images/about-placeholder.jpg" alt="About Me" class="about-photo">
+                            <div class="about-image-decoration"></div>
+                        </div>
+                        <div class="about-experience-badge">
+                            <span class="experience-years">5+</span>
+                            <span class="experience-text">Years of<br>Experience</span>
+                        </div>
+                    </div>
+                    
+                    <div class="about-content reveal-right">
+                        <span class="section-label">About Me</span>
+                        <h2 class="section-title">Passionate About Driving Digital Growth</h2>
+                        
+                        <div class="about-text">
+                            <p>
+                                I'm a results-driven digital marketing professional with a passion for helping businesses unlock their full potential online. With over five years of experience across diverse industries, I've developed a unique blend of creative thinking and analytical expertise that delivers measurable results.
+                            </p>
+                            <p>
+                                My approach combines data-driven strategy with creative excellence. I believe that great marketing isn't just about reaching people—it's about connecting with them in meaningful ways that inspire action. Whether it's crafting compelling content, optimising campaigns for maximum ROI, or building brand awareness, I'm committed to exceeding expectations.
+                            </p>
+                            <p>
+                                When I'm not immersed in marketing analytics or creative brainstorming, you'll find me staying ahead of industry trends, experimenting with emerging technologies, and continuously expanding my skill set through certifications and professional development.
+                            </p>
+                        </div>
+                        
+                        <div class="about-highlights">
+                            <div class="highlight">
+                                <div class="highlight-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                                        <polyline points="22,4 12,14.01 9,11.01"/>
+                                    </svg>
+                                </div>
+                                <div class="highlight-content">
+                                    <h4>Data-Driven Approach</h4>
+                                    <p>Every decision backed by analytics and insights</p>
+                                </div>
+                            </div>
+                            
+                            <div class="highlight">
+                                <div class="highlight-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                                        <polyline points="22,4 12,14.01 9,11.01"/>
+                                    </svg>
+                                </div>
+                                <div class="highlight-content">
+                                    <h4>Creative Excellence</h4>
+                                    <p>Innovative campaigns that capture attention</p>
+                                </div>
+                            </div>
+                            
+                            <div class="highlight">
+                                <div class="highlight-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                                        <polyline points="22,4 12,14.01 9,11.01"/>
+                                    </svg>
+                                </div>
+                                <div class="highlight-content">
+                                    <h4>Results Focused</h4>
+                                    <p>Committed to delivering measurable ROI</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <a href="#contact" class="btn btn-primary">
+                            <span>Let's Work Together</span>
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <div class="section-header text-center reveal-fade">
+                    <span class="section-label">My Expertise</span>
+                    <h2 class="section-title">Skills & Tools</h2>
+                    <p class="section-description">
+                        A comprehensive toolkit for delivering exceptional marketing results
+                    </p>
+                </div>
+                
+                <div class="skills-grid">
+                    <div class="skill-card reveal-fade" data-delay="0">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="11" cy="11" r="8"/>
+                                <path d="M21 21l-4.35-4.35"/>
+                                <path d="M11 8v6M8 11h6"/>
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">SEO</h3>
+                        <p class="skill-description">Technical SEO, on-page optimisation, link building, and content strategy</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="95"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card reveal-fade" data-delay="100">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M21 12a9 9 0 11-9-9c2.52 0 4.85.83 6.72 2.24"/>
+                                <path d="M21 3v6h-6"/>
+                                <path d="M10 8l2 2 4-4"/>
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">Google Analytics</h3>
+                        <p class="skill-description">GA4 implementation, custom reports, conversion tracking, and data analysis</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="90"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card reveal-fade" data-delay="200">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                <path d="M9 9h6v6H9z"/>
+                                <path d="M9 3v6M15 3v6M9 15v6M15 15v6M3 9h6M15 9h6M3 15h6M15 15h6"/>
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">Google Ads</h3>
+                        <p class="skill-description">Search, Display, Shopping, and YouTube campaign management</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="92"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card reveal-fade" data-delay="300">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v12"/>
+                                <path d="M15.5 8.5a4 4 0 11-7 0"/>
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">Meta Ads</h3>
+                        <p class="skill-description">Facebook & Instagram advertising, audience targeting, and creative testing</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="88"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card reveal-fade" data-delay="400">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">Canva</h3>
+                        <p class="skill-description">Visual content creation, brand templates, and social media graphics</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="95"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card reveal-fade" data-delay="500">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">Adobe Creative Cloud</h3>
+                        <p class="skill-description">Photoshop, Illustrator, Premiere Pro for professional creative assets</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="85"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card reveal-fade" data-delay="600">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2a10 10 0 1010 10 4 4 0 01-5-5 4 4 0 01-5-5"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">HubSpot</h3>
+                        <p class="skill-description">CRM, marketing automation, email workflows, and lead nurturing</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="87"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card reveal-fade" data-delay="700">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                                <path d="M14 2v6h6"/>
+                                <path d="M16 13H8M16 17H8M10 9H8"/>
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">Copywriting</h3>
+                        <p class="skill-description">Persuasive copy, brand messaging, and conversion-focused content</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="93"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card reveal-fade" data-delay="800">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/>
+                                <path d="M12 22V12M3.27 6.96L12 12l8.73-5.04"/>
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">Content Strategy</h3>
+                        <p class="skill-description">Editorial planning, content calendars, and audience-first content</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="91"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card reveal-fade" data-delay="900">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">WordPress</h3>
+                        <p class="skill-description">Website development, SEO plugins, and performance optimisation</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="88"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card reveal-fade" data-delay="1000">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2a4 4 0 014 4c0 1.95-1.4 3.58-3.25 3.93L12 16"/>
+                                <circle cx="12" cy="20" r="2"/>
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">AI Marketing Tools</h3>
+                        <p class="skill-description">ChatGPT, Jasper, MidJourney, and AI-powered analytics</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="89"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card reveal-fade" data-delay="1100">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">CRM Systems</h3>
+                        <p class="skill-description">Salesforce, HubSpot CRM, customer journey mapping</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="86"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section section--alt" id="services">
+            <div class="container">
+                <div class="section-header text-center reveal-fade">
+                    <span class="section-label">What I Do</span>
+                    <h2 class="section-title">Services</h2>
+                    <p class="section-description">
+                        Comprehensive digital marketing solutions tailored to your business goals
+                    </p>
+                </div>
+                
+                <div class="services-grid">
+                    <article class="service-card reveal-fade" data-delay="0">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="11" cy="11" r="8"/>
+                                <path d="M21 21l-4.35-4.35"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Search Engine Optimisation</h3>
+                        <p class="service-description">
+                            Boost your organic visibility with comprehensive SEO strategies including technical audits, keyword research, content optimisation, and link building campaigns.
+                        </p>
+                        <ul class="service-features">
+                            <li>Technical SEO Audits</li>
+                            <li>Keyword Strategy</li>
+                            <li>On-Page Optimisation</li>
+                            <li>Link Building</li>
+                        </ul>
+                    </article>
+                    
+                    <article class="service-card reveal-fade" data-delay="100">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                <path d="M3 9h18M9 21V9"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">PPC Advertising</h3>
+                        <p class="service-description">
+                            Maximise ROI with data-driven paid advertising campaigns across Google Ads, Microsoft Advertising, and programmatic platforms.
+                        </p>
+                        <ul class="service-features">
+                            <li>Google Ads Management</li>
+                            <li>Display Advertising</li>
+                            <li>Remarketing Campaigns</li>
+                            <li>Shopping Ads</li>
+                        </ul>
+                    </article>
+                    
+                    <article class="service-card reveal-fade" data-delay="200">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Social Media Marketing</h3>
+                        <p class="service-description">
+                            Build authentic connections and grow your brand presence across social platforms with strategic content and community management.
+                        </p>
+                        <ul class="service-features">
+                            <li>Content Strategy</li>
+                            <li>Community Management</li>
+                            <li>Paid Social Campaigns</li>
+                            <li>Influencer Partnerships</li>
+                        </ul>
+                    </article>
+                    
+                    <article class="service-card reveal-fade" data-delay="300">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Email Marketing</h3>
+                        <p class="service-description">
+                            Nurture leads and drive conversions with personalised email campaigns, automated workflows, and data-driven optimisation.
+                        </p>
+                        <ul class="service-features">
+                            <li>Campaign Strategy</li>
+                            <li>Automation Workflows</li>
+                            <li>A/B Testing</li>
+                            <li>List Segmentation</li>
+                        </ul>
+                    </article>
+                    
+                    <article class="service-card reveal-fade" data-delay="400">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                                <polyline points="14,2 14,8 20,8"/>
+                                <line x1="16" y1="13" x2="8" y2="13"/>
+                                <line x1="16" y1="17" x2="8" y2="17"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Content Marketing</h3>
+                        <p class="service-description">
+                            Attract and engage your target audience with compelling content that educates, entertains, and drives action.
+                        </p>
+                        <ul class="service-features">
+                            <li>Content Strategy</li>
+                            <li>Blog Writing</li>
+                            <li>Video Production</li>
+                            <li>Content Distribution</li>
+                        </ul>
+                    </article>
+                    
+                    <article class="service-card reveal-fade" data-delay="500">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M8 12h8M12 8v8"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Brand Strategy</h3>
+                        <p class="service-description">
+                            Define and strengthen your brand identity with strategic positioning, messaging frameworks, and visual identity guidelines.
+                        </p>
+                        <ul class="service-features">
+                            <li>Brand Positioning</li>
+                            <li>Visual Identity</li>
+                            <li>Messaging Framework</li>
+                            <li>Brand Guidelines</li>
+                        </ul>
+                    </article>
+                    
+                    <article class="service-card reveal-fade" data-delay="600">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M21 12a9 9 0 11-9-9c2.52 0 4.85.83 6.72 2.24"/>
+                                <path d="M21 3v6h-6"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Analytics & Reporting</h3>
+                        <p class="service-description">
+                            Transform data into actionable insights with comprehensive analytics, custom dashboards, and performance reporting.
+                        </p>
+                        <ul class="service-features">
+                            <li>GA4 Setup & Config</li>
+                            <li>Custom Dashboards</li>
+                            <li>Conversion Tracking</li>
+                            <li>Performance Reports</li>
+                        </ul>
+                    </article>
+                    
+                    <article class="service-card reveal-fade" data-delay="700">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/>
+                                <path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Marketing Strategy</h3>
+                        <p class="service-description">
+                            Develop comprehensive marketing strategies aligned with your business objectives, target audience, and competitive landscape.
+                        </p>
+                        <ul class="service-features">
+                            <li>Market Research</li>
+                            <li>Competitive Analysis</li>
+                            <li>Go-to-Market Strategy</li>
+                            <li>Budget Planning</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio section" id="portfolio">
+            <div class="container">
+                <div class="section-header text-center reveal-fade">
+                    <span class="section-label">Featured Work</span>
+                    <h2 class="section-title">Case Studies</h2>
+                    <p class="section-description">
+                        Explore how I've helped businesses achieve measurable growth through strategic digital marketing
+                    </p>
+                </div>
+                
+                <div class="portfolio-grid">
+                    <article class="project-card reveal-fade" data-delay="0">
+                        <div class="project-image">
+                            <img src="assets/images/project-1.jpg" alt="Social Media Campaign for Fashion Brand">
+                            <div class="project-overlay">
+                                <a href="pages/social-media-campaign.html" class="project-link">View Case Study</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Social Media Marketing</span>
+                            <h3 class="project-title">Fashion Brand Social Media Campaign</h3>
+                            <p class="project-description">
+                                Developed and executed a comprehensive social media strategy that increased engagement by 280% and drove £150K in direct sales.
+                            </p>
+                            <div class="project-tools">
+                                <span class="tool-tag">Meta Ads</span>
+                                <span class="tool-tag">Instagram</span>
+                                <span class="tool-tag">Canva</span>
+                            </div>
+                            <div class="project-result">
+                                <span class="result-label">Key Result</span>
+                                <span class="result-value">+280% Engagement</span>
+                            </div>
+                            <a href="pages/social-media-campaign.html" class="project-cta">
+                                View Case Study
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <article class="project-card reveal-fade" data-delay="100">
+                        <div class="project-image">
+                            <img src="assets/images/project-2.jpg" alt="SEO Campaign for E-commerce">
+                            <div class="project-overlay">
+                                <a href="pages/seo-case-study.html" class="project-link">View Case Study</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Search Engine Optimisation</span>
+                            <h3 class="project-title">E-commerce SEO Transformation</h3>
+                            <p class="project-description">
+                                Complete SEO overhaul for an e-commerce retailer, achieving first-page rankings for 150+ target keywords and 340% organic traffic growth.
+                            </p>
+                            <div class="project-tools">
+                                <span class="tool-tag">SEMrush</span>
+                                <span class="tool-tag">Ahrefs</span>
+                                <span class="tool-tag">Google Analytics</span>
+                            </div>
+                            <div class="project-result">
+                                <span class="result-label">Key Result</span>
+                                <span class="result-value">+340% Organic Traffic</span>
+                            </div>
+                            <a href="pages/seo-case-study.html" class="project-cta">
+                                View Case Study
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <article class="project-card reveal-fade" data-delay="200">
+                        <div class="project-image">
+                            <img src="assets/images/project-3.jpg" alt="PPC Campaign for SaaS">
+                            <div class="project-overlay">
+                                <a href="pages/ppc-campaign.html" class="project-link">View Case Study</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">PPC Advertising</span>
+                            <h3 class="project-title">SaaS Lead Generation Campaign</h3>
+                            <p class="project-description">
+                                Designed and optimised a multi-channel PPC campaign that reduced cost per acquisition by 45% while increasing qualified leads by 200%.
+                            </p>
+                            <div class="project-tools">
+                                <span class="tool-tag">Google Ads</span>
+                                <span class="tool-tag">LinkedIn Ads</span>
+                                <span class="tool-tag">HubSpot</span>
+                            </div>
+                            <div class="project-result">
+                                <span class="result-label">Key Result</span>
+                                <span class="result-value">5.2x ROAS</span>
+                            </div>
+                            <a href="pages/ppc-campaign.html" class="project-cta">
+                                View Case Study
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <article class="project-card reveal-fade" data-delay="300">
+                        <div class="project-image">
+                            <img src="assets/images/project-4.jpg" alt="Email Marketing Automation">
+                            <div class="project-overlay">
+                                <a href="pages/email-marketing.html" class="project-link">View Case Study</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Email Marketing</span>
+                            <h3 class="project-title">B2B Email Automation System</h3>
+                            <p class="project-description">
+                                Built a comprehensive email automation system with personalised nurture sequences, achieving 42% open rates and 12% conversion rate.
+                            </p>
+                            <div class="project-tools">
+                                <span class="tool-tag">Mailchimp</span>
+                                <span class="tool-tag">HubSpot</span>
+                                <span class="tool-tag">Zapier</span>
+                            </div>
+                            <div class="project-result">
+                                <span class="result-label">Key Result</span>
+                                <span class="result-value">42% Open Rate</span>
+                            </div>
+                            <a href="pages/email-marketing.html" class="project-cta">
+                                View Case Study
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <article class="project-card reveal-fade" data-delay="400">
+                        <div class="project-image">
+                            <img src="assets/images/project-5.jpg" alt="Brand Identity Project">
+                            <div class="project-overlay">
+                                <a href="pages/branding-project.html" class="project-link">View Case Study</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Branding & Strategy</span>
+                            <h3 class="project-title">Start-up Brand Identity Launch</h3>
+                            <p class="project-description">
+                                Created a complete brand identity from scratch including positioning, visual identity, and launch strategy for a FinTech start-up.
+                            </p>
+                            <div class="project-tools">
+                                <span class="tool-tag">Adobe CC</span>
+                                <span class="tool-tag">Figma</span>
+                                <span class="tool-tag">Canva</span>
+                            </div>
+                            <div class="project-result">
+                                <span class="result-label">Key Result</span>
+                                <span class="result-value">85% Brand Recall</span>
+                            </div>
+                            <a href="pages/branding-project.html" class="project-cta">
+                                View Case Study
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <article class="project-card reveal-fade" data-delay="500">
+                        <div class="project-image">
+                            <img src="assets/images/project-6.jpg" alt="Website Marketing Strategy">
+                            <div class="project-overlay">
+                                <a href="pages/website-marketing.html" class="project-link">View Case Study</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Website & Content</span>
+                            <h3 class="project-title">Website Conversion Optimisation</h3>
+                            <p class="project-description">
+                                Led a complete website redesign and conversion optimisation project that increased leads by 180% and reduced bounce rate by 35%.
+                            </p>
+                            <div class="project-tools">
+                                <span class="tool-tag">WordPress</span>
+                                <span class="tool-tag">Hotjar</span>
+                                <span class="tool-tag">Google Optimize</span>
+                            </div>
+                            <div class="project-result">
+                                <span class="result-label">Key Result</span>
+                                <span class="result-value">+180% Conversions</span>
+                            </div>
+                            <a href="pages/website-marketing.html" class="project-cta">
+                                View Case Study
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="experience section section--alt" id="experience">
+            <div class="container">
+                <div class="section-header text-center reveal-fade">
+                    <span class="section-label">Career Journey</span>
+                    <h2 class="section-title">Experience</h2>
+                    <p class="section-description">
+                        A track record of driving results across diverse industries and marketing disciplines
+                    </p>
+                </div>
+                
+                <div class="timeline">
+                    <div class="timeline-item reveal-fade" data-delay="0">
+                        <div class="timeline-marker">
+                            <div class="timeline-dot"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2023 - Present</span>
+                            <h3 class="timeline-title">Senior Digital Marketing Manager</h3>
+                            <span class="timeline-company">Global Tech Solutions Ltd</span>
+                            <p class="timeline-description">
+                                Leading a team of 5 marketers to drive digital strategy across multiple product lines. Managed £500K annual budget, achieving 35% YoY revenue growth through integrated campaigns.
+                            </p>
+                            <ul class="timeline-achievements">
+                                <li>Increased marketing qualified leads by 150%</li>
+                                <li>Reduced customer acquisition cost by 40%</li>
+                                <li>Launched successful product launch campaign reaching 2M+ users</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item reveal-fade" data-delay="100">
+                        <div class="timeline-marker">
+                            <div class="timeline-dot"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2021 - 2023</span>
+                            <h3 class="timeline-title">Digital Marketing Specialist</h3>
+                            <span class="timeline-company">Creative Agency Group</span>
+                            <p class="timeline-description">
+                                Managed end-to-end digital campaigns for 15+ clients across e-commerce, SaaS, and professional services sectors. Specialised in SEO, PPC, and social media marketing.
+                            </p>
+                            <ul class="timeline-achievements">
+                                <li>Achieved average 4.5x ROAS across PPC campaigns</li>
+                                <li>Grew client organic traffic by average of 200%</li>
+                                <li>Developed scalable campaign frameworks adopted agency-wide</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item reveal-fade" data-delay="200">
+                        <div class="timeline-marker">
+                            <div class="timeline-dot"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2019 - 2021</span>
+                            <h3 class="timeline-title">Marketing Coordinator</h3>
+                            <span class="timeline-company">Retail Innovations Inc</span>
+                            <p class="timeline-description">
+                                Supported marketing operations for a fast-growing e-commerce brand. Gained hands-on experience across email marketing, content creation, and performance analytics.
+                            </p>
+                            <ul class="timeline-achievements">
+                                <li>Built email list from 5K to 50K subscribers</li>
+                                <li>Created 200+ pieces of marketing content</li>
+                                <li>Implemented first GA4 tracking setup for the company</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item reveal-fade" data-delay="300">
+                        <div class="timeline-marker">
+                            <div class="timeline-dot"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2018 - 2019</span>
+                            <h3 class="timeline-title">Marketing Intern</h3>
+                            <span class="timeline-company">Digital Start-up Hub</span>
+                            <p class="timeline-description">
+                                Started my marketing career supporting social media management and content creation for early-stage start-ups. Discovered my passion for data-driven marketing.
+                            </p>
+                            <ul class="timeline-achievements">
+                                <li>Managed social media for 8 start-up clients</li>
+                                <li>Completed Google Analytics and Google Ads certifications</li>
+                                <li>Contributed to 3 successful product launch campaigns</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section class="certifications section" id="certifications">
+            <div class="container">
+                <div class="section-header text-center reveal-fade">
+                    <span class="section-label">Credentials</span>
+                    <h2 class="section-title">Certifications</h2>
+                    <p class="section-description">
+                        Continuously learning and staying current with industry-recognised certifications
+                    </p>
+                </div>
+                
+                <div class="certifications-grid">
+                    <div class="certification-card reveal-fade" data-delay="0">
+                        <div class="certification-logo">
+                            <img src="assets/icons/google-analytics.svg" alt="Google Analytics">
+                        </div>
+                        <div class="certification-content">
+                            <h3 class="certification-title">Google Analytics Certified</h3>
+                            <span class="certification-issuer">Google</span>
+                            <span class="certification-date">2024</span>
+                        </div>
+                        <div class="certification-badge">Verified</div>
+                    </div>
+                    
+                    <div class="certification-card reveal-fade" data-delay="100">
+                        <div class="certification-logo">
+                            <img src="assets/icons/google-ads.svg" alt="Google Ads">
+                        </div>
+                        <div class="certification-content">
+                            <h3 class="certification-title">Google Ads Certified</h3>
+                            <span class="certification-issuer">Google</span>
+                            <span class="certification-date">2024</span>
+                        </div>
+                        <div class="certification-badge">Verified</div>
+                    </div>
+                    
+                    <div class="certification-card reveal-fade" data-delay="200">
+                        <div class="certification-logo">
+                            <img src="assets/icons/hubspot.svg" alt="HubSpot">
+                        </div>
+                        <div class="certification-content">
+                            <h3 class="certification-title">HubSpot Inbound Marketing</h3>
+                            <span class="certification-issuer">HubSpot Academy</span>
+                            <span class="certification-date">2024</span>
+                        </div>
+                        <div class="certification-badge">Verified</div>
+                    </div>
+                    
+                    <div class="certification-card reveal-fade" data-delay="300">
+                        <div class="certification-logo">
+                            <img src="assets/icons/meta.svg" alt="Meta">
+                        </div>
+                        <div class="certification-content">
+                            <h3 class="certification-title">Meta Blueprint Certified</h3>
+                            <span class="certification-issuer">Meta</span>
+                            <span class="certification-date">2023</span>
+                        </div>
+                        <div class="certification-badge">Verified</div>
+                    </div>
+                    
+                    <div class="certification-card reveal-fade" data-delay="400">
+                        <div class="certification-logo">
+                            <img src="assets/icons/semrush.svg" alt="SEMrush">
+                        </div>
+                        <div class="certification-content">
+                            <h3 class="certification-title">SEMrush SEO Certified</h3>
+                            <span class="certification-issuer">SEMrush Academy</span>
+                            <span class="certification-date">2023</span>
+                        </div>
+                        <div class="certification-badge">Verified</div>
+                    </div>
+                    
+                    <div class="certification-card reveal-fade" data-delay="500">
+                        <div class="certification-logo">
+                            <img src="assets/icons/linkedin.svg" alt="LinkedIn">
+                        </div>
+                        <div class="certification-content">
+                            <h3 class="certification-title">Content Marketing Specialist</h3>
+                            <span class="certification-issuer">LinkedIn Learning</span>
+                            <span class="certification-date">2023</span>
+                        </div>
+                        <div class="certification-badge">Verified</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials section section--alt" id="testimonials">
+            <div class="container">
+                <div class="section-header text-center reveal-fade">
+                    <span class="section-label">Client Feedback</span>
+                    <h2 class="section-title">Testimonials</h2>
+                    <p class="section-description">
+                        What clients and colleagues say about working with me
+                    </p>
+                </div>
+                
+                <div class="testimonials-grid">
+                    <blockquote class="testimonial-card reveal-fade" data-delay="0">
+                        <div class="testimonial-rating">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <p class="testimonial-text">
+                            "Working with this marketing professional transformed our online presence. Our organic traffic increased by 340% in just 6 months, and the quality of leads has been exceptional. Their strategic approach and attention to detail made all the difference."
+                        </p>
+                        <footer class="testimonial-author">
+                            <img src="assets/images/testimonial-1.jpg" alt="Sarah Mitchell" class="author-photo">
+                            <div class="author-info">
+                                <cite class="author-name">Sarah Mitchell</cite>
+                                <span class="author-title">Marketing Director, TechStart Ltd</span>
+                            </div>
+                        </footer>
+                    </blockquote>
+                    
+                    <blockquote class="testimonial-card reveal-fade" data-delay="100">
+                        <div class="testimonial-rating">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <p class="testimonial-text">
+                            "Exceptional talent with a rare combination of creative thinking and analytical skills. They managed our PPC campaigns and achieved a 5x return on ad spend while significantly reducing our acquisition costs. Highly recommended."
+                        </p>
+                        <footer class="testimonial-author">
+                            <img src="assets/images/testimonial-2.jpg" alt="James Cooper" class="author-photo">
+                            <div class="author-info">
+                                <cite class="author-name">James Cooper</cite>
+                                <span class="author-title">CEO, E-Commerce Solutions</span>
+                            </div>
+                        </footer>
+                    </blockquote>
+                    
+                    <blockquote class="testimonial-card reveal-fade" data-delay="200">
+                        <div class="testimonial-rating">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <p class="testimonial-text">
+                            "Our social media engagement went through the roof after they took over our strategy. Professional, creative, and always bringing fresh ideas to the table. They truly understand how to connect brands with their audiences."
+                        </p>
+                        <footer class="testimonial-author">
+                            <img src="assets/images/testimonial-3.jpg" alt="Emma Thompson" class="author-photo">
+                            <div class="author-info">
+                                <cite class="author-name">Emma Thompson</cite>
+                                <span class="author-title">Brand Manager, Fashion Forward</span>
+                            </div>
+                        </footer>
+                    </blockquote>
+                    
+                    <blockquote class="testimonial-card reveal-fade" data-delay="300">
+                        <div class="testimonial-rating">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <p class="testimonial-text">
+                            "A true strategic partner. They helped us build our brand from scratch and develop a go-to-market strategy that exceeded all expectations. Their deep understanding of digital marketing and customer psychology is impressive."
+                        </p>
+                        <footer class="testimonial-author">
+                            <img src="assets/images/testimonial-4.jpg" alt="Michael Roberts" class="author-photo">
+                            <div class="author-info">
+                                <cite class="author-name">Michael Roberts</cite>
+                                <span class="author-title">Founder, FinTech Innovations</span>
+                            </div>
+                        </footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info reveal-left">
+                        <span class="section-label">Get In Touch</span>
+                        <h2 class="section-title">Let's Work Together</h2>
+                        <p class="contact-description">
+                            Ready to take your digital marketing to the next level? I'd love to hear about your project and discuss how I can help you achieve your goals.
+                        </p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                        <polyline points="22,6 12,13 2,6"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:hello@yourname.com">hello@yourname.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/>
+                                        <rect x="2" y="9" width="4" height="12"/>
+                                        <circle cx="4" cy="4" r="2"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">LinkedIn</span>
+                                    <a href="[linkedin.com](https://linkedin.com/in/yourprofile)" target="_blank" rel="noopener">linkedin.com/in/yourprofile</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                                        <circle cx="12" cy="10" r="3"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Location</span>
+                                    <span>London, United Kingdom</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="availability-badge">
+                            <span class="availability-dot"></span>
+                            <span>Available for new projects</span>
+                        </div>
+                        
+                        <div class="social-links">
+                            <a href="[linkedin.com](https://linkedin.com/in/yourprofile)" class="social-link" target="_blank" rel="noopener" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                </svg>
+                            </a>
+                            <a href="[twitter.com](https://twitter.com/yourprofile)" class="social-link" target="_blank" rel="noopener" aria-label="Twitter">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                                </svg>
+                            </a>
+                            <a href="[instagram.com](https://instagram.com/yourprofile)" class="social-link" target="_blank" rel="noopener" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                                </svg>
+                            </a>
+                            <a href="[behance.net](https://behance.net/yourprofile)" class="social-link" target="_blank" rel="noopener" aria-label="Behance">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M6.938 4.503c.702 0 1.34.06 1.92.188.577.13 1.07.33 1.485.61.41.28.733.65.96 1.12.225.47.34 1.05.34 1.73 0 .74-.17 1.36-.507 1.86-.338.5-.837.9-1.502 1.22.906.26 1.576.72 2.022 1.37.448.66.665 1.45.665 2.36 0 .75-.13 1.39-.41 1.93-.28.55-.67 1-1.16 1.35-.48.348-1.05.6-1.67.767-.61.165-1.252.254-1.91.254H0V4.51h6.938v-.007zM6.545 9.66c.517 0 .955-.146 1.31-.436.355-.29.53-.715.53-1.27 0-.317-.06-.58-.165-.794a1.32 1.32 0 00-.448-.52 1.86 1.86 0 00-.673-.282 3.682 3.682 0 00-.834-.09H3.26v3.39h3.285v.002zm.213 5.77c.31 0 .6-.035.87-.105.27-.07.51-.18.72-.334.21-.154.38-.36.5-.622.12-.262.18-.577.18-.946 0-.752-.21-1.3-.63-1.65-.42-.35-1-.52-1.72-.52H3.26v4.18h3.5v-.003zM21.792 18.36c-.54.546-1.42.82-2.63.82-.85 0-1.545-.18-2.1-.54-.55-.36-.91-.8-1.08-1.31h6.36v-1.15c0-.92-.17-1.72-.5-2.42-.33-.7-.77-1.27-1.32-1.72-.55-.45-1.18-.79-1.9-1.01-.72-.22-1.48-.33-2.28-.33-.83 0-1.6.12-2.3.35-.7.23-1.32.57-1.84 1.02-.52.44-.93.98-1.23 1.61-.3.63-.45 1.34-.45 2.13s.15 1.51.45 2.14c.3.63.71 1.17 1.23 1.61.52.45 1.14.79 1.84 1.02.7.23 1.47.35 2.3.35.93 0 1.76-.16 2.5-.49.73-.32 1.36-.82 1.87-1.48l-1.62-1.12zm-2.63-6.35c.8 0 1.45.2 1.96.6.51.4.8.97.87 1.7h-5.66c.1-.72.42-1.28.96-1.69.54-.41 1.17-.61 1.87-.61zM15.3 4.51h6.47v1.55H15.3z"/>
+                                </svg>
+                            </a>
+                        </div>
+                        
+                        <a href="assets/resume.pdf" class="btn btn-secondary btn-download" download>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                            </svg>
+                            <span>Download CV</span>
+                        </a>
+                    </div>
+                    
+                    <div class="contact-form-wrapper reveal-right">
+                        <form class="contact-form" id="contactForm" action="#" method="POST">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name</label>
+                                <input type="text" id="name" name="name" class="form-input" placeholder="John Smith" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="company" class="form-label">Company (Optional)</label>
+                                <input type="text" id="company" name="company" class="form-input" placeholder="Your Company">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="service" class="form-label">Service Interested In</label>
+                                <select id="service" name="service" class="form-input form-select">
+                                    <option value="">Select a service</option>
+                                    <option value="seo">SEO</option>
+                                    <option value="ppc">PPC Advertising</option>
+                                    <option value="social">Social Media Marketing</option>
+                                    <option value="email">Email Marketing</option>
+                                    <option value="content">Content Marketing</option>
+                                    <option value="branding">Branding</option>
+                                    <option value="strategy">Marketing Strategy</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="budget" class="form-label">Budget Range</label>
+                                <select id="budget" name="budget" class="form-input form-select">
+                                    <option value="">Select budget range</option>
+                                    <option value="<5k">Under £5,000</option>
+                                    <option value="5k-10k">£5,000 - £10,000</option>
+                                    <option value="10k-25k">£10,000 - £25,000</option>
+                                    <option value="25k-50k">£25,000 - £50,000</option>
+                                    <option value="50k+">£50,000+</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group form-group--full">
+                                <label for="message" class="form-label">Your Message</label>
+                                <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell me about your project..." rows="5" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span>Send Message</span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#hero" class="footer-logo">
+                        <span class="logo-text">Portfolio</span>
+                        <span class="logo-dot"></span>
+                    </a>
+                    <p class="footer-tagline">
+                        Transforming brands through strategic digital marketing.
+                    </p>
+                </div>
+                
+                <nav class="footer-nav">
+                    <div class="footer-nav-column">
+                        <h4 class="footer-nav-title">Navigation</h4>
+                        <ul class="footer-nav-list">
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#portfolio">Portfolio</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-nav-column">
+                        <h4 class="footer-nav-title">Services</h4>
+                        <ul class="footer-nav-list">
+                            <li><a href="#services">SEO</a></li>
+                            <li><a href="#services">PPC Advertising</a></li>
+                            <li><a href="#services">Social Media</a></li>
+                            <li><a href="#services">Email Marketing</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-nav-column">
+                        <h4 class="footer-nav-title">Connect</h4>
+                        <ul class="footer-nav-list">
+                            <li><a href="[linkedin.com](https://linkedin.com/in/yourprofile)" target="_blank" rel="noopener">LinkedIn</a></li>
+                            <li><a href="[twitter.com](https://twitter.com/yourprofile)" target="_blank" rel="noopener">Twitter</a></li>
+                            <li><a href="[instagram.com](https://instagram.com/yourprofile)" target="_blank" rel="noopener">Instagram</a></li>
+                            <li><a href="mailto:hello@yourname.com">Email</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">
+                    © <span id="currentYear"></span> Your Name. All rights reserved.
+                </p>
+                <p class="footer-credit">
+                    Designed & Built with passion
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
